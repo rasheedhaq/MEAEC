@@ -1,0 +1,51 @@
+
+10 15%
+II
+
+09 15%
+III Combinational Logic: combinational Circuits
+and design procedure — binary adder and
+subtractor — multi—level NAND and NOR
+circuits — Exclusive-OR and Equivalence
+Functions.
+Implementation of combination logic: parallel
+adder,
+carry look ahead adder, BCD adder, code
+converter,
+magnitude comparator, decoder, multiplexer,
+demultiplexer, parity generator.
+09 15%
+IV
+Sequential logic circuits: latches and flip-flops –
+edge triggering and level-triggering — RS, JK,
+D and T flipflops — race condition — masterslave flip-flop.
+Clocked sequential circuits: state diagram —
+state
+reduction and assignment — design with state
+equations
+07  15%
+V Registers: registers with parallel load - shift
+registers
+universal shift registers – application: serial
+adder. 08 20%
+Counters: asynchronous counters — binary and
+BCD
+ripple counters — timing sequences —
+synchronous
+counters — up-down counter, BCD counter,
+Johnson
+counter, Ring counter
+VI
+Memory and Programmable Logic: RandomAccess
+Memory (RAM)—Memory Decoding—Error
+Detection and Correction — Read only Memory
+(ROM), Programmable Logic Array (PLA).
+HDL: fundamentals, combinational logic, adder,
+multiplexer.
+Case Study : Implementation of 4-bit adder and
+4-bit by 4-bit multiplier using VHDL
+Arithmetic algorithms: Algorithms for addition
+and
+subtraction of binary and BCD numbers,
+algorithms for floating point addition and
+subtraction , Booth’s Algorithm

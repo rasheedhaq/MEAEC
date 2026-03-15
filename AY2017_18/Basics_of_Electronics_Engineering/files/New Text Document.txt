@@ -1,0 +1,27 @@
+Module I (7 hours) 
+?  Evolution of Electronics, Impact of Electronics in industry and in society.
+?  Resistors, Capacitors: Types, Specifications. Standard values, Marking, Colour coding.
+?  Inductors and Transformers: Types, Specifications, Principle of working.
+?  Electro mechanical components: Relays and contactors.
+ 
+Module II (7 hours) 
+?  PN Junction diode: Intrinsic and extrinsic semiconductors, Principle of operation, V-I characteristics, Principle of working of Zener diode, Photo diode, LED and Solar cell.
+?  Bipolar Junction Transistors: PNP and NPN structures, Principle of operation, Input and output characteristics of common emitter configuration (npn only).
+ 
+Module III (8 hours) 
+?  Rectifiers and power supplies: Block diagram description of a dc power supply ,Half wave and full wave (including bridge) rectifier, capacitor filter, working of simple zener voltage regulator.
+?  Amplifiers and Oscillators: Circuit diagram and working of common emitter amplifier, Block diagram of Public address system, Concepts of feedback, Working principles of oscillators, Circuit diagram & working of RC phase shift oscillator.
+ 
+Module IV (6 hours) 
+?  Analogue integrated circuits: Functional block diagram of operational amplifier, Ideal operational amplifier, Inverting and non-inverting amplifier.
+?  Digital ICs: Logic Gates.
+?  Electronic Instrumentation: Principle and block diagram of digital multimeter, Digital storage oscilloscope, and Function generator.
+ 
+Module V (5 hours)
+?  Radio communication: Principle of AM & FM, Frequency bands used for various communication systems, Block diagram of Super heterodyne receiver.
+?  Satellite communication: Concept of geo-stationary Satellite system.
+ 
+Module VI (6 hours)
+?  Mobile communication: Basic principles of cellular communications, concepts of cells, frequency reuse.
+?  Optical communication: Block diagram of the optical communication system, Principle of light transmission through fiber, Advantages of optical communication systems.
+Entertainment Electronics Technology: Basic principles and block diagram of cable TV, CCTV, DTH system.

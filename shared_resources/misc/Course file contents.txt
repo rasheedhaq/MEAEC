@@ -1,0 +1,12 @@
+ The course file should contain 
+
+ 1) Assignment details
+  2) year calendar
+  3) attendance filled
+  4) internal question paper and scheme of valuation
+  5)answer paper of top mark , average mark  and  least mark student in the class 
+  6)Roll list of students
+  7) Subject wise attendance
+  8) first series marks
+  9)previous years question paper
+  10) copy of assignment
